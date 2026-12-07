@@ -72,18 +72,16 @@ Bluejay is the testing, monitoring, and improvement layer for conversational AI 
 
 Everything profiled for Bluejay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bluejay/](https://apis.io/providers/bluejay/)** — or go straight to one of the APIs or properties below.
 
-### APIs (61)
+### APIs (118)
 
 - [Bluejay Agents API](https://apis.io/apis/bluejay/bluejay-agents-api/) — The Agents API from Bluejay — 9 operation(s) for agents.
 - [Bluejay Alerts API](https://apis.io/apis/bluejay/bluejay-alerts-api/) — The Alerts API from Bluejay — 3 operation(s) for alerts.
 - [Bluejay Api Keys API](https://apis.io/apis/bluejay/bluejay-api-keys-api/) — The Api Keys API from Bluejay — 2 operation(s) for api keys.
 - [Bluejay Bland API](https://apis.io/apis/bluejay/bluejay-bland-api/) — The bland API from Bluejay — 1 operation(s) for bland.
 - [Bluejay Call Logs API](https://apis.io/apis/bluejay/bluejay-call-logs-api/) — The Call Logs API from Bluejay — 8 operation(s) for call logs.
-- [Bluejay Check Queue Simulation Run API](https://apis.io/apis/bluejay/bluejay-check-queue-simulation-run-api/) — The Check Queue Simulation Run API from Bluejay — 1 operation(s) for check queue simulation run.
 - [Bluejay Communities API](https://apis.io/apis/bluejay/bluejay-communities-api/) — The Communities API from Bluejay — 5 operation(s) for communities.
 - [Bluejay Compare Experiment Runs API](https://apis.io/apis/bluejay/bluejay-compare-experiment-runs-api/) — The Compare Experiment Runs API from Bluejay — 1 operation(s) for compare experiment runs.
 - [Bluejay Create Schedule API](https://apis.io/apis/bluejay/bluejay-create-schedule-api/) — The Create Schedule API from Bluejay — 1 operation(s) for create schedule.
-- [Bluejay Create Simulation API](https://apis.io/apis/bluejay/bluejay-create-simulation-api/) — The Create Simulation API from Bluejay — 1 operation(s) for create simulation.
 - [Bluejay Custom Metrics API](https://apis.io/apis/bluejay/bluejay-custom-metrics-api/) — The Custom Metrics API from Bluejay — 7 operation(s) for custom metrics.
 - [Bluejay Customer Personas API](https://apis.io/apis/bluejay/bluejay-customer-personas-api/) — The Customer Personas API from Bluejay — 4 operation(s) for customer personas.
 - [Bluejay Customer Traits API](https://apis.io/apis/bluejay/bluejay-customer-traits-api/) — The Customer Traits API from Bluejay — 5 operation(s) for customer traits.
@@ -93,14 +91,9 @@ Everything profiled for Bluejay is published on APIs.io rather than in this repo
 - [Bluejay End Conversations API](https://apis.io/apis/bluejay/bluejay-end-conversations-api/) — The End Conversations API from Bluejay — 1 operation(s) for end conversations.
 - [Bluejay Evaluate API](https://apis.io/apis/bluejay/bluejay-evaluate-api/) — The Evaluate API from Bluejay — 2 operation(s) for evaluate.
 - [Bluejay Folders API](https://apis.io/apis/bluejay/bluejay-folders-api/) — The Folders API from Bluejay — 6 operation(s) for folders.
-- [Bluejay Generate Custom Metrics API](https://apis.io/apis/bluejay/bluejay-generate-custom-metrics-api/) — The Generate Custom Metrics API from Bluejay — 1 operation(s) for generate custom metrics.
 - [Bluejay Generate Customer Personas API](https://apis.io/apis/bluejay/bluejay-generate-customer-personas-api/) — The Generate Customer Personas API from Bluejay — 1 operation(s) for generate customer personas.
-- [Bluejay Generate Digital Humans API](https://apis.io/apis/bluejay/bluejay-generate-digital-humans-api/) — The Generate Digital Humans API from Bluejay — 1 operation(s) for generate digital humans.
 - [Bluejay Generate Test Scenarios API](https://apis.io/apis/bluejay/bluejay-generate-test-scenarios-api/) — The Generate Test Scenarios API from Bluejay — 1 operation(s) for generate test scenarios.
 - [Bluejay Generate Translated Transcript API](https://apis.io/apis/bluejay/bluejay-generate-translated-transcript-api/) — The Generate Translated Transcript API from Bluejay — 1 operation(s) for generate translated transcript.
-- [Bluejay Get All Simulations API](https://apis.io/apis/bluejay/bluejay-get-all-simulations-api/) — The Get All Simulations API from Bluejay — 1 operation(s) for get all simulations.
-- [Bluejay Get Simulation Runs API](https://apis.io/apis/bluejay/bluejay-get-simulation-runs-api/) — The Get Simulation Runs API from Bluejay — 1 operation(s) for get simulation runs.
-- [Bluejay Get Simulations By Agent API](https://apis.io/apis/bluejay/bluejay-get-simulations-by-agent-api/) — The Get Simulations By Agent API from Bluejay — 1 operation(s) for get simulations by agent.
 - [Bluejay Goals API](https://apis.io/apis/bluejay/bluejay-goals-api/) — The Goals API from Bluejay — 1 operation(s) for goals.
 - [Bluejay HTTP Text Agent API](https://apis.io/apis/bluejay/bluejay-http-text-agent-api/) — The HTTP Text Agent API from Bluejay — 2 operation(s) for http text agent.
 - [Bluejay Integration Keys API](https://apis.io/apis/bluejay/bluejay-integration-keys-api/) — The Integration Keys API from Bluejay — 3 operation(s) for integration keys.
@@ -118,9 +111,7 @@ Everything profiled for Bluejay is published on APIs.io rather than in this repo
 - [Bluejay Regen Test Scenarios API](https://apis.io/apis/bluejay/bluejay-regen-test-scenarios-api/) — The Regen Test Scenarios API from Bluejay — 1 operation(s) for regen test scenarios.
 - [Bluejay Regeneration API](https://apis.io/apis/bluejay/bluejay-regeneration-api/) — The Regeneration API from Bluejay — 1 operation(s) for regeneration.
 - [Bluejay Retell API](https://apis.io/apis/bluejay/bluejay-retell-api/) — The retell API from Bluejay — 1 operation(s) for retell.
-- [Bluejay Retrieve Simulation Result API](https://apis.io/apis/bluejay/bluejay-retrieve-simulation-result-api/) — The Retrieve Simulation Result API from Bluejay — 1 operation(s) for retrieve simulation result.
 - [Bluejay Retrieve Simulation Results API](https://apis.io/apis/bluejay/bluejay-retrieve-simulation-results-api/) — The Retrieve Simulation Results API from Bluejay — 1 operation(s) for retrieve simulation results.
-- [Bluejay Send Text API](https://apis.io/apis/bluejay/bluejay-send-text-api/) — The Send Text API from Bluejay — 1 operation(s) for send text.
 - [Bluejay Simulation Results API](https://apis.io/apis/bluejay/bluejay-simulation-results-api/) — The Simulation Results API from Bluejay — 1 operation(s) for simulation results.
 - [Bluejay Simulation Runs API](https://apis.io/apis/bluejay/bluejay-simulation-runs-api/) — The Simulation Runs API from Bluejay — 2 operation(s) for simulation runs.
 - [Bluejay Simulations API](https://apis.io/apis/bluejay/bluejay-simulations-api/) — The Simulations API from Bluejay — 3 operation(s) for simulations.
@@ -133,8 +124,74 @@ Everything profiled for Bluejay is published on APIs.io rather than in this repo
 - [Bluejay Vapi API](https://apis.io/apis/bluejay/bluejay-vapi-api/) — The vapi API from Bluejay — 3 operation(s) for vapi.
 - [Bluejay Webhook Management API](https://apis.io/apis/bluejay/bluejay-webhook-management-api/) — The Webhook Management API from Bluejay — 2 operation(s) for webhook management.
 - [Bluejay Weekly notifications API](https://apis.io/apis/bluejay/bluejay-weekly-notifications-api/) — The Weekly notifications API from Bluejay — 1 operation(s) for weekly notifications.
-- [Bluejay Workflows API](https://apis.io/apis/bluejay/bluejay-workflows-api/) — The Workflows API from Bluejay — 3 operation(s) for workflows.
-- [Bluejay API](https://apis.io/apis/bluejay/bluejay-bluejay-api-api/) — The Bluejay API API from Bluejay — 0 operation(s) for bluejay api.
+- [Bluejay Agent Versions API](https://apis.io/apis/bluejay/bluejay-agent-versions-api/) — The Agent Versions API from Bluejay — 5 operation(s) for agent versions.
+- [Bluejay Agent Workflow API](https://apis.io/apis/bluejay/bluejay-agent-workflow-api/) — The Agent Workflow API from Bluejay — 14 operation(s) for agent workflow.
+- [Bluejay Aligned Diff API](https://apis.io/apis/bluejay/bluejay-aligned-diff-api/) — The Aligned Diff API from Bluejay — 1 operation(s) for aligned diff.
+- [Bluejay Amelia API](https://apis.io/apis/bluejay/bluejay-amelia-api/) — The Amelia API from Bluejay — 4 operation(s) for amelia.
+- [Bluejay BBB API](https://apis.io/apis/bluejay/bluejay-bbb-api/) — The BBB API from Bluejay — 2 operation(s) for bbb.
+- [Bluejay Bluejay as Code API](https://apis.io/apis/bluejay/bluejay-bluejay-as-code-api/) — The Bluejay as Code API from Bluejay — 2 operation(s) for bluejay as code.
+- [Bluejay BluejayAI References API](https://apis.io/apis/bluejay/bluejay-bluejayai-references-api/) — The BluejayAI References API from Bluejay — 2 operation(s) for bluejayai references.
+- [Bluejay Custom Metric Templates API](https://apis.io/apis/bluejay/bluejay-custom-metric-templates-api/) — The Custom Metric Templates API from Bluejay — 8 operation(s) for custom metric templates.
+- [Bluejay Dashboards API](https://apis.io/apis/bluejay/bluejay-dashboards-api/) — The Dashboards API from Bluejay — 4 operation(s) for dashboards.
+- [Bluejay Documents API](https://apis.io/apis/bluejay/bluejay-documents-api/) — The Documents API from Bluejay — 6 operation(s) for documents.
+- [Bluejay Email Simulations API](https://apis.io/apis/bluejay/bluejay-email-simulations-api/) — The Email Simulations API from Bluejay — 2 operation(s) for email simulations.
+- [Bluejay Google Agents API](https://apis.io/apis/bluejay/bluejay-google-agents-api/) — The google_agents API from Bluejay — 3 operation(s) for google_agents.
+- [Bluejay Google Ces API](https://apis.io/apis/bluejay/bluejay-google-ces-api/) — The google_ces API from Bluejay — 2 operation(s) for google_ces.
+- [Bluejay Google Dfcx API](https://apis.io/apis/bluejay/bluejay-google-dfcx-api/) — The google_dfcx API from Bluejay — 1 operation(s) for google_dfcx.
+- [Bluejay Health API](https://apis.io/apis/bluejay/bluejay-health-api/) — The Health API from Bluejay — 2 operation(s) for health.
+- [Bluejay Human Edits API](https://apis.io/apis/bluejay/bluejay-human-edits-api/) — The Human Edits API from Bluejay — 12 operation(s) for human edits.
+- [Bluejay Internal API](https://apis.io/apis/bluejay/bluejay-internal-api/) — The Internal API from Bluejay — 5 operation(s) for internal.
+- [Bluejay Issues API](https://apis.io/apis/bluejay/bluejay-issues-api/) — The Issues API from Bluejay — 2 operation(s) for issues.
+- [Bluejay Journey Steps API](https://apis.io/apis/bluejay/bluejay-journey-steps-api/) — The Journey Steps API from Bluejay — 1 operation(s) for journey steps.
+- [Bluejay Live Transcripts API](https://apis.io/apis/bluejay/bluejay-live-transcripts-api/) — The Live Transcripts API from Bluejay — 1 operation(s) for live transcripts.
+- [Bluejay Livekit API](https://apis.io/apis/bluejay/bluejay-livekit-api/) — The livekit API from Bluejay — 1 operation(s) for livekit.
+- [Bluejay Metronome Webhook API](https://apis.io/apis/bluejay/bluejay-metronome-webhook-api/) — The Metronome Webhook API from Bluejay — 1 operation(s) for metronome webhook.
+- [Bluejay Observability Conversations API](https://apis.io/apis/bluejay/bluejay-observability-conversations-api/) — The Observability Conversations API from Bluejay — 2 operation(s) for observability conversations.
+- [Bluejay Observability Issues API](https://apis.io/apis/bluejay/bluejay-observability-issues-api/) — The Observability Issues API from Bluejay — 2 operation(s) for observability issues.
+- [Bluejay Oidc API](https://apis.io/apis/bluejay/bluejay-oidc-api/) — The oidc API from Bluejay — 2 operation(s) for oidc.
+- [Bluejay Open AI API](https://apis.io/apis/bluejay/bluejay-openai-api/) — The OpenAI API from Bluejay — 1 operation(s) for openai.
+- [Bluejay Personalities API](https://apis.io/apis/bluejay/bluejay-personalities-api/) — The Personalities API from Bluejay — 3 operation(s) for personalities.
+- [Bluejay Preview Chat API](https://apis.io/apis/bluejay/bluejay-preview-chat-api/) — The Preview Chat API from Bluejay — 1 operation(s) for preview chat.
+- [Bluejay Recently Deleted API](https://apis.io/apis/bluejay/bluejay-recently-deleted-api/) — The Recently Deleted API from Bluejay — 2 operation(s) for recently deleted.
+- [Bluejay Red-Team Simulations API](https://apis.io/apis/bluejay/bluejay-red-team-simulations-api/) — The Red-Team Simulations API from Bluejay — 4 operation(s) for red-team simulations.
+- [Bluejay Rerun Simulation Results API](https://apis.io/apis/bluejay/bluejay-rerun-simulation-results-api/) — The Rerun Simulation Results API from Bluejay — 1 operation(s) for rerun simulation results.
+- [Bluejay Scenario Builder API](https://apis.io/apis/bluejay/bluejay-scenario-builder-api/) — The Scenario Builder API from Bluejay — 6 operation(s) for scenario builder.
+- [Bluejay Schedule API](https://apis.io/apis/bluejay/bluejay-schedule-api/) — The Schedule API from Bluejay — 1 operation(s) for schedule.
+- [Bluejay Schedules API](https://apis.io/apis/bluejay/bluejay-schedules-api/) — The Schedules API from Bluejay — 1 operation(s) for schedules.
+- [Bluejay SCIM API](https://apis.io/apis/bluejay/bluejay-scim-api/) — The SCIM API from Bluejay — 6 operation(s) for scim.
+- [Bluejay Self Improve API](https://apis.io/apis/bluejay/bluejay-self-improve-api/) — The Self-Improve API from Bluejay — 3 operation(s) for self-improve.
+- [Bluejay Sierra API](https://apis.io/apis/bluejay/bluejay-sierra-api/) — The Sierra API from Bluejay — 1 operation(s) for sierra.
+- [Bluejay Simulation Issues API](https://apis.io/apis/bluejay/bluejay-simulation-issues-api/) — The Simulation Issues API from Bluejay — 2 operation(s) for simulation issues.
+- [Bluejay Slack Assistant API](https://apis.io/apis/bluejay/bluejay-slack-assistant-api/) — The Slack Assistant API from Bluejay — 2 operation(s) for slack assistant.
+- [Bluejay SMS Testing API](https://apis.io/apis/bluejay/bluejay-sms-testing-api/) — The SMS Testing API from Bluejay — 4 operation(s) for sms testing.
+- [Bluejay Stripe Webhook API](https://apis.io/apis/bluejay/bluejay-stripe-webhook-api/) — The Stripe Webhook API from Bluejay — 1 operation(s) for stripe webhook.
+- [Bluejay Twins API](https://apis.io/apis/bluejay/bluejay-twins-api/) — The twins API from Bluejay — 2 operation(s) for twins.
+- [Bluejay Uptime API](https://apis.io/apis/bluejay/bluejay-uptime-api/) — The Uptime API from Bluejay — 7 operation(s) for uptime.
+- [Bluejay Usage Alerts API](https://apis.io/apis/bluejay/bluejay-usage-alerts-api/) — The Usage Alerts API from Bluejay — 2 operation(s) for usage alerts.
+- [Bluejay Voice Clones API](https://apis.io/apis/bluejay/bluejay-voice-clones-api/) — The Voice Clones API from Bluejay — 3 operation(s) for voice clones.
+- [Bluejay Voice Generation API](https://apis.io/apis/bluejay/bluejay-voice-generation-api/) — The Voice Generation API from Bluejay — 1 operation(s) for voice generation.
+- [Bluejay Widgets API](https://apis.io/apis/bluejay/bluejay-widgets-api/) — The Widgets API from Bluejay — 3 operation(s) for widgets.
+- [Bluejay Workflow Extraction API](https://apis.io/apis/bluejay/bluejay-workflow-extraction-api/) — The Workflow Extraction API from Bluejay — 4 operation(s) for workflow extraction.
+- [Bluejay Workspaces API](https://apis.io/apis/bluejay/bluejay-workspaces-api/) — The Workspaces API from Bluejay — 8 operation(s) for workspaces.
+- [Bluejay Azure DevOps API](https://apis.io/apis/bluejay/bluejay-azure-devops-api/) — The Azure DevOps API from Bluejay, for azure devops.
+- [Bluejay BOG API](https://apis.io/apis/bluejay/bluejay-bog-api/) — The BOG API from Bluejay, for bog.
+- [Bluejay CI Integrations API](https://apis.io/apis/bluejay/bluejay-ci-integrations-api/) — The CI Integrations API from Bluejay, for ci integrations.
+- [Bluejay Custom Metrics v2 API](https://apis.io/apis/bluejay/bluejay-custom-metrics-v2-api/) — The Custom Metrics v2 API from Bluejay, for custom metrics v2.
+- [Bluejay Datasets API](https://apis.io/apis/bluejay/bluejay-datasets-api/) — The Datasets API from Bluejay, for datasets.
+- [Bluejay Digital Humans v2 API](https://apis.io/apis/bluejay/bluejay-digital-humans-v2-api/) — The Digital Humans v2 API from Bluejay, for digital humans v2.
+- [Bluejay GitLab API](https://apis.io/apis/bluejay/bluejay-gitlab-api/) — The GitLab API from Bluejay, for gitlab.
+- [Bluejay Load Tests API](https://apis.io/apis/bluejay/bluejay-load-tests-api/) — The Load Tests API from Bluejay, for load tests.
+- [Bluejay Model Configs API](https://apis.io/apis/bluejay/bluejay-model-configs-api/) — The Model Configs API from Bluejay, for model configs.
+- [Bluejay Personas API](https://apis.io/apis/bluejay/bluejay-personas-api/) — The Personas API from Bluejay, for personas.
+- [Bluejay Phone Provider Accounts API](https://apis.io/apis/bluejay/bluejay-phone-provider-accounts-api/) — The Phone Provider Accounts API from Bluejay, for phone provider accounts.
+- [Bluejay Queue Simulation Run v2 API](https://apis.io/apis/bluejay/bluejay-queue-simulation-run-v2-api/) — The Queue Simulation Run v2 API from Bluejay, for queue simulation run v2.
+- [Bluejay Retrieve Simulation Results v2 API](https://apis.io/apis/bluejay/bluejay-retrieve-simulation-results-v2-api/) — The Retrieve Simulation Results v2 API from Bluejay, for retrieve simulation results v2.
+- [Bluejay Sessions API](https://apis.io/apis/bluejay/bluejay-sessions-api/) — The Sessions API from Bluejay, for sessions.
+- [Bluejay Simulated Conversations API](https://apis.io/apis/bluejay/bluejay-simulated-conversations-api/) — The Simulated Conversations API from Bluejay, for simulated conversations.
+- [Bluejay Simulations v2 API](https://apis.io/apis/bluejay/bluejay-simulations-v2-api/) — The Simulations v2 API from Bluejay, for simulations v2.
+- [Bluejay Telnyx API](https://apis.io/apis/bluejay/bluejay-telnyx-api/) — The Telnyx API from Bluejay, for telnyx.
+- [Bluejay Tool mocks API](https://apis.io/apis/bluejay/bluejay-tool-mocks-api/) — The Tool mocks API from Bluejay, for tool mocks.
+- [Bluejay Voices API](https://apis.io/apis/bluejay/bluejay-voices-api/) — The Voices API from Bluejay, for voices.
 
 ### Published properties
 
@@ -157,6 +214,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Bluejay Agentic Access](https://apis.io/agentic-access/bluejay/bluejay-agentic-access/)
+
+#### JSON Schema (120)
+
+The data models the API reads and writes.
+
+- [ActivePackageResponse](https://apis.io/schemas/bluejay/bluejay-active-package-response/)
+- [AddDigitalHumansToSimulationResponse](https://apis.io/schemas/bluejay/bluejay-add-digital-humans-to-simulation-response/)
+- [AddMetricsToLabResponse](https://apis.io/schemas/bluejay/bluejay-add-metrics-to-lab-response/)
+- [AddPhoneNumberRequest](https://apis.io/schemas/bluejay/bluejay-add-phone-number-request/)
+- [AddPhoneNumbersResponse](https://apis.io/schemas/bluejay/bluejay-add-phone-numbers-response/)
+- [AddToCommunityRequest](https://apis.io/schemas/bluejay/bluejay-add-to-community-request/)
+- [AgentPydantic](https://apis.io/schemas/bluejay/bluejay-agent-pydantic/)
+- [AgentRequest](https://apis.io/schemas/bluejay/bluejay-agent-request/)
+- [AgentResponse](https://apis.io/schemas/bluejay/bluejay-agent-response/)
+- [AgentUpdateRequest](https://apis.io/schemas/bluejay/bluejay-agent-update-request/)
+- [AgentUpdateResponse](https://apis.io/schemas/bluejay/bluejay-agent-update-response/)
+- [AgentUpdateWithExternalIdRequest](https://apis.io/schemas/bluejay/bluejay-agent-update-with-external-id-request/)
+- [AgentVersionResponse](https://apis.io/schemas/bluejay/bluejay-agent-version-response/)
+- [AlertResponse](https://apis.io/schemas/bluejay/bluejay-alert-response/)
+- [AlertResultsResponse](https://apis.io/schemas/bluejay/bluejay-alert-results-response/)
+- [AttachAgentResponse](https://apis.io/schemas/bluejay/bluejay-attach-agent-response/)
+- [AutoreloadRequest](https://apis.io/schemas/bluejay/bluejay-autoreload-request/)
+- [BlandVoiceSessionRequest](https://apis.io/schemas/bluejay/bluejay-bland-voice-session-request/)
+- [BulkDeleteCallLogsRequest](https://apis.io/schemas/bluejay/bluejay-bulk-delete-call-logs-request/)
+- [BulkDeleteCallLogsResponse](https://apis.io/schemas/bluejay/bluejay-bulk-delete-call-logs-response/)
+- [Call Request Using Bluejay Agent ID](https://apis.io/schemas/bluejay/bluejay-call-request-using-agent-id/)
+- [Call Request Using External Agent ID](https://apis.io/schemas/bluejay/bluejay-call-request-using-external-agent-id/)
+- [CancelSimulationRunResponse](https://apis.io/schemas/bluejay/bluejay-cancel-simulation-run-response/)
+- [CommunitiesListResponse](https://apis.io/schemas/bluejay/bluejay-communities-list-response/)
+- [CommunityResponse](https://apis.io/schemas/bluejay/bluejay-community-response/)
+- …and 95 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bluejay Context](https://apis.io/jsonld/bluejay/bluejay-context/)
 
 #### Collections (60)
 
@@ -195,18 +289,33 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Bluejay Openapi Overlay](https://apis.io/overlays/bluejay/bluejay-openapi-overlay/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bluejay API Rules](https://apis.io/rules/bluejay/bluejay-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Bluejay Authentication](https://apis.io/security/bluejay/bluejay-authentication/)
 - [Bluejay Domain Security](https://apis.io/security/bluejay/bluejay-domain-security/)
+- [Bluejay Trust Center](https://apis.io/security/bluejay/bluejay-trust-center/)
+- [Bluejay Vulnerability Disclosure](https://apis.io/security/bluejay/bluejay-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Bluejay Plans Pricing](https://apis.io/plans/bluejay/bluejay-plans-pricing/)
+- [Bluejay Price Estimates](https://apis.io/plans/bluejay/bluejay-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Bluejay Finops](https://apis.io/finops/bluejay/bluejay-finops/)
 
 ## Where to find this API
 
@@ -217,11 +326,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.getbluejay.ai/quickstart)
 - [API reference](https://docs.getbluejay.ai/api-reference/introduction)
 - [Pricing](https://getbluejay.ai/pricing)
-- [Sign up](https://app.getbluejay.ai/sign-up)
 - [Blog](https://getbluejay.ai/blog)
+- [Security](https://getbluejay.ai/security)
+- [Compliance](https://getbluejay.ai/security)
 - [Trust centre](https://compliance.getbluejay.ai/)
 - [Terms of service](https://getbluejay.ai/terms-of-service)
 - [Privacy policy](https://getbluejay.ai/privacy-policy)
+- [Status](https://status.getbluejay.ai/status/services)
 
 ## API Evangelist rating
 
