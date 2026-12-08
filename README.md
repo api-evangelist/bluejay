@@ -215,7 +215,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bluejay Agentic Access](https://apis.io/agentic-access/bluejay/bluejay-agentic-access/)
 
-#### JSON Schema (120)
+#### JSON Schema (236)
 
 The data models the API reads and writes.
 
@@ -225,6 +225,8 @@ The data models the API reads and writes.
 - [AddPhoneNumberRequest](https://apis.io/schemas/bluejay/bluejay-add-phone-number-request/)
 - [AddPhoneNumbersResponse](https://apis.io/schemas/bluejay/bluejay-add-phone-numbers-response/)
 - [AddToCommunityRequest](https://apis.io/schemas/bluejay/bluejay-add-to-community-request/)
+- [AddWorkspaceMembersResponse](https://apis.io/schemas/bluejay/bluejay-add-workspace-members-response/)
+- [AdminCreateTemplateRequest](https://apis.io/schemas/bluejay/bluejay-admin-create-template-request/)
 - [AgentPydantic](https://apis.io/schemas/bluejay/bluejay-agent-pydantic/)
 - [AgentRequest](https://apis.io/schemas/bluejay/bluejay-agent-request/)
 - [AgentResponse](https://apis.io/schemas/bluejay/bluejay-agent-response/)
@@ -235,16 +237,14 @@ The data models the API reads and writes.
 - [AlertResponse](https://apis.io/schemas/bluejay/bluejay-alert-response/)
 - [AlertResultsResponse](https://apis.io/schemas/bluejay/bluejay-alert-results-response/)
 - [AttachAgentResponse](https://apis.io/schemas/bluejay/bluejay-attach-agent-response/)
+- [AttachVapiToolRequest](https://apis.io/schemas/bluejay/bluejay-attach-vapi-tool-request/)
 - [AutoreloadRequest](https://apis.io/schemas/bluejay/bluejay-autoreload-request/)
+- [BbbTokenRequest](https://apis.io/schemas/bluejay/bluejay-bbb-token-request/)
 - [BlandVoiceSessionRequest](https://apis.io/schemas/bluejay/bluejay-bland-voice-session-request/)
-- [BulkDeleteCallLogsRequest](https://apis.io/schemas/bluejay/bluejay-bulk-delete-call-logs-request/)
-- [BulkDeleteCallLogsResponse](https://apis.io/schemas/bluejay/bluejay-bulk-delete-call-logs-response/)
-- [Call Request Using Bluejay Agent ID](https://apis.io/schemas/bluejay/bluejay-call-request-using-agent-id/)
-- [Call Request Using External Agent ID](https://apis.io/schemas/bluejay/bluejay-call-request-using-external-agent-id/)
-- [CancelSimulationRunResponse](https://apis.io/schemas/bluejay/bluejay-cancel-simulation-run-response/)
-- [CommunitiesListResponse](https://apis.io/schemas/bluejay/bluejay-communities-list-response/)
-- [CommunityResponse](https://apis.io/schemas/bluejay/bluejay-community-response/)
-- …and 95 more published on APIs.io
+- [BluejayAsCodePayload](https://apis.io/schemas/bluejay/bluejay-bluejay-as-code-payload/)
+- [Body_check_consent_audio_v1_internal_twins_consent_post](https://apis.io/schemas/bluejay/bluejay-body-check-consent-audio-v1-internal-twins-consent-post/)
+- [Body_create_voice_clone_v1_voice_clones_post](https://apis.io/schemas/bluejay/bluejay-body-create-voice-clone-v1-voice-clones-post/)
+- …and 211 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -336,18 +336,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 55.7 |
-| Contract governance | 4.5 |
-| Operational transparency | 23.7 |
+| Contract quality | 61.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 61.3 |
-| Access clarity | 77.6 |
+| Access clarity | 83.0 |
 
-**Agent readiness 38.9** — agent-ready (gated down from agent-native)
+**Agent readiness 42.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -360,20 +360,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — AI & Biometrics
+**Regulatory alignment 21.8** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bluejay/](https://apis.io/providers/bluejay/).
 
